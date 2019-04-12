@@ -1,1 +1,1 @@
-https://review.tizen.org/gerrit/#/c/platform/upstream/efl/+/203354/
+https://insights.stackoverflow.com/survey/2019?utm_source=Iterable&utm_medium=email&utm_campaign=dev-survey-2019
